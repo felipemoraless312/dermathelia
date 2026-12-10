@@ -1,0 +1,675 @@
+{
+  "piel-luz": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2356,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#d8b8a8"
+  },
+  "crema-textura": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2400,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#888888"
+  },
+  "sombra-planta": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#e8c8a8"
+  },
+  "rostro-perfil": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2257,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#281818"
+  },
+  "rostro-cerca": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2697,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#e8c8b8"
+  },
+  "arco-luz": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2400,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#887868"
+  },
+  "gotero-manos": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 3200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#d8c8b8"
+  },
+  "gotero-reflejo": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#b8a898"
+  },
+  "tarro-crema": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#b89878"
+  },
+  "serum-espalda": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1800,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#b8a898"
+  },
+  "doctora": {
+    "carpeta": "clinica",
+    "ancho": 720,
+    "alto": 900,
+    "anchos": [
+      480,
+      720
+    ],
+    "color": "#d8d8d8"
+  },
+  "doctora-completa": {
+    "carpeta": "clinica",
+    "ancho": 1200,
+    "alto": 1800,
+    "anchos": [
+      480,
+      800,
+      1200
+    ],
+    "color": "#c8c8c8"
+  },
+  "fachada": {
+    "carpeta": "clinica",
+    "ancho": 1200,
+    "alto": 800,
+    "anchos": [
+      480,
+      800,
+      1200
+    ],
+    "color": "#f8f8f8"
+  },
+  "recepcion": {
+    "carpeta": "clinica",
+    "ancho": 1200,
+    "alto": 800,
+    "anchos": [
+      480,
+      800,
+      1200
+    ],
+    "color": "#c8b898"
+  },
+  "cabina-laser": {
+    "carpeta": "clinica",
+    "ancho": 1200,
+    "alto": 800,
+    "anchos": [
+      480,
+      800,
+      1200
+    ],
+    "color": "#d8d8c8"
+  },
+  "consulta": {
+    "carpeta": "clinica",
+    "ancho": 1200,
+    "alto": 800,
+    "anchos": [
+      480,
+      800,
+      1200
+    ],
+    "color": "#d8d8c8"
+  },
+  "cabina-facial": {
+    "carpeta": "clinica",
+    "ancho": 594,
+    "alto": 392,
+    "anchos": [
+      480,
+      594
+    ],
+    "color": "#d8d8c8"
+  },
+  "cabina-tratamiento": {
+    "carpeta": "clinica",
+    "ancho": 594,
+    "alto": 324,
+    "anchos": [
+      480,
+      594
+    ],
+    "color": "#c8c8c8"
+  },
+  "sala-cosmetica": {
+    "carpeta": "clinica",
+    "ancho": 588,
+    "alto": 392,
+    "anchos": [
+      480,
+      588
+    ],
+    "color": "#b8b8a8"
+  },
+  "consultorio": {
+    "carpeta": "clinica",
+    "ancho": 590,
+    "alto": 392,
+    "anchos": [
+      480,
+      590
+    ],
+    "color": "#e8d8d8"
+  },
+  "dermatoscopio": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#282828"
+  },
+  "analisis-lunar": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#f8e8d8"
+  },
+  "analisis-digital": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#f8f8e8"
+  },
+  "depilacion-laser": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#f8f8e8"
+  },
+  "toxina": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#181818"
+  },
+  "peeling": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#c8b898"
+  },
+  "mascarilla": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#080808"
+  },
+  "facial-equipo": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#e8d8d8"
+  },
+  "aparatologia": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#e8e8d8"
+  },
+  "cirugia": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1013,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#a8a8a8"
+  },
+  "frascos-neutros": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 1200,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#787868"
+  },
+  "frascos-ambar": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#d8d8d8"
+  },
+  "inyeccion": {
+    "carpeta": "concepto",
+    "ancho": 1800,
+    "alto": 2700,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800
+    ],
+    "color": "#e8d8d8"
+  },
+  "promo-toxina": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-co2": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-farmacia": {
+    "carpeta": "promos",
+    "ancho": 864,
+    "alto": 1152,
+    "anchos": [
+      480,
+      864
+    ],
+    "color": "#180808"
+  },
+  "promo-faciales": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-radiofrecuencia": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-electroporacion": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-marcas": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-micropuncion": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "promo-portada": {
+    "carpeta": "promos",
+    "ancho": 3277,
+    "alto": 4096,
+    "anchos": [
+      480,
+      900
+    ],
+    "color": "#e8e8d8"
+  },
+  "ig-doctora": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#b8c8e8"
+  },
+  "ig-acne": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#e8a8b8"
+  },
+  "ig-manchas": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#a8c8e8"
+  },
+  "ig-dia-medico": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#c8d8e8"
+  },
+  "ig-led": {
+    "carpeta": "redes",
+    "ancho": 361,
+    "alto": 640,
+    "anchos": [
+      361
+    ],
+    "color": "#080808"
+  },
+  "ig-agosto": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#a8a8a8"
+  },
+  "ig-adolescentes": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#a89898"
+  },
+  "ig-checklist": {
+    "carpeta": "redes",
+    "ancho": 512,
+    "alto": 640,
+    "anchos": [
+      512
+    ],
+    "color": "#f8f8f8"
+  },
+  "panorama-piel": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1413,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#d8a898"
+  },
+  "dermatoscopio-rostro": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#686868"
+  },
+  "consulta-cosmetica": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#f8f8f8"
+  },
+  "mascarilla-blanca": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#181828"
+  },
+  "facial-cabina": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#e8e8e8"
+  },
+  "luz-roja": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#181818"
+  },
+  "laser-cabina": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#f8f8f8"
+  },
+  "gotero-ambar": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#080808"
+  },
+  "frascos-gua-sha": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1802,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#080808"
+  },
+  "piel-hidratada": {
+    "carpeta": "concepto",
+    "ancho": 2400,
+    "alto": 1600,
+    "anchos": [
+      480,
+      800,
+      1200,
+      1800,
+      2400
+    ],
+    "color": "#787878"
+  }
+}

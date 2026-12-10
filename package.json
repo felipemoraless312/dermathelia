@@ -1,0 +1,28 @@
+{
+  "name": "dermathelia",
+  "private": true,
+  "type": "module",
+  "description": "Dermathelia – Clínica y Farmacia Dermatológica Dra. Fanny Kramsky Soto: sitio institucional",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "nuxt dev --port 3002",
+    "dev:red": "nuxt dev --port 3002 --host 0.0.0.0",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.11.3",
+    "nuxt": "^4.5.2",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.140",
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.3.12"
+  }
+}
